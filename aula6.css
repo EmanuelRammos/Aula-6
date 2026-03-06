@@ -1,0 +1,11 @@
+.conteudo{
+    background-color: rgb(170, 165, 164);
+    width: 50%;
+    margin: 0 auto;
+    height: 250px;
+    font-size: 80px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 20px;/* Arredondamento borda*/
+    box-shadow: 4px 7px 29px 13px rgba(0,0,0,0.73);/*Adiciona borda*/
+}
